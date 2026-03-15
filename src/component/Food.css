@@ -1,0 +1,18 @@
+.image-width{
+    width: 250px;
+    border-radius: 10px;
+
+}
+.food-container{
+    border: 2px solid green;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+.food-bg{
+    background-color: rgb(64, 171, 64);
+}
+.text-color{
+    color: black;
+}

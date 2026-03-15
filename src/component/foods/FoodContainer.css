@@ -1,0 +1,10 @@
+.all-food-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.picture-width{
+    width: 100px;
+    border-radius: 10px;
+    margin-left: 5px;
+
+}
